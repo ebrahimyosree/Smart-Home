@@ -4,6 +4,7 @@ A simple Smart Home Automation System built using Arduino that combines home sec
 
 The project integrates multiple sensors and actuators to automate common household tasks while improving convenience and security. All system components are managed through a single Arduino program using non-blocking timing with `millis()` for efficient multitasking.
 
+![Project photo](home.jpg)
 ---
 
 ## 📖 Overview
